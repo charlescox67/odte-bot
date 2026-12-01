@@ -78,3 +78,8 @@ data: Yahoo, option quotes ~20m stale
 SPY: C setup L1435 stop 738.56 (SPY) — outside entry window 10:00-14:00
 QQQ: no setup as of 14:52 | trend up | vwap 666.54 | last low 666.82@1340 high 669.76@1420 | close 669.81
 equity $4,667.50 | cash $4,667.50 | open 0 | closed 74
+data: Yahoo, option quotes ~20m stale
+--- tick 2026-12-01 15:17:00 EST (signals as of 14:57) ---
+SPY: C setup L1435 stop 738.56 (SPY) — outside entry window 10:00-14:00
+QQQ: no setup as of 14:57 | trend up | vwap 666.79 | last low 666.82@1340 high 669.76@1420 | close 670.16
+equity $4,667.50 | cash $4,667.50 | open 0 | closed 74
