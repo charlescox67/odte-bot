@@ -495,3 +495,8 @@ data: Yahoo, option quotes ~20m stale
 SPY: C setup L1220 stop 738.59 (SPY) — already holding
 QQQ: C setup L1200 stop 664.93 (QQQ) — already holding
 equity $5,298.51 | cash $4,080.10 | open 2 | closed 74
+data: Yahoo, option quotes ~20m stale
+--- tick 2026-12-02 13:01:00 EST (signals as of 12:41) ---
+SPY: C setup L1220 stop 738.59 (SPY) — already holding
+QQQ: C setup L1200 stop 664.93 (QQQ) — already holding
+equity $5,116.05 | cash $4,080.10 | open 2 | closed 74
