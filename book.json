@@ -2392,7 +2392,7 @@
       "stop_underlying": 738.2491157863451,
       "spread_at_entry": 0.01,
       "event_day": "",
-      "exit_basis": "",
+      "exit_basis": "quote",
       "runner": false,
       "fees": 2.04,
       "peak_pct": 0.0,
