@@ -444,3 +444,8 @@ SPY: C setup L1200 stop 738.32 (SPY) — already holding
   RUNNER QQQ261202C00666000 at +61%: breaking out hard, holding for a deep red candle (keeps 40% of its best, min +30%)
 QQQ: C setup L1200 stop 664.93 (QQQ) — already holding
 equity $5,077.10 | cash $4,080.10 | open 2 | closed 74
+data: Yahoo, option quotes ~20m stale
+--- tick 2026-12-02 12:51:00 EST (signals as of 12:31) ---
+SPY: C setup L1200 stop 738.32 (SPY) — already holding
+QQQ: C setup L1200 stop 664.93 (QQQ) — already holding
+equity $5,043.10 | cash $4,080.10 | open 2 | closed 74
