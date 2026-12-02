@@ -464,3 +464,9 @@ data: Yahoo, option quotes ~20m stale
 SPY: C setup L1200 stop 738.32 (SPY) — already holding
 QQQ: C setup L1200 stop 664.93 (QQQ) — already holding
 equity $5,022.10 | cash $4,080.10 | open 2 | closed 74
+data: Yahoo, option quotes ~20m stale
+--- tick 2026-12-02 12:55:00 EST (signals as of 12:35) ---
+  TRAIL SPY261202C00739000 stop 738.32 -> 738.59
+SPY: C setup L1220 stop 738.59 (SPY) — already holding
+QQQ: C setup L1200 stop 664.93 (QQQ) — already holding
+equity $5,194.00 | cash $4,080.10 | open 2 | closed 74
