@@ -651,3 +651,8 @@ SPY: no setup as of 13:11 | trend up | vwap 738.88 | last low 738.59@1220 high 7
   CLOSE QQQ261202C00666000 x2 @ 2.11 (runner_floor) pnl $+98.72 after $2.72 fees (+32% on the option)
 QQQ: no setup as of 13:11 | trend up | vwap 665.45 | last low 664.93@1200 high 669.26@1255 | close 668.41
 equity $4,933.01 | cash $4,500.19 | open 1 | closed 75
+data: Yahoo, option quotes ~20m stale
+--- tick 2026-12-02 13:32:00 EST (signals as of 13:12) ---
+SPY: no setup as of 13:12 | trend up | vwap 738.88 | last low 738.59@1220 high 741.18@1255 | close 740.53
+QQQ: no setup as of 13:12 | trend up | vwap 665.45 | last low 664.93@1200 high 669.26@1255 | close 668.41
+equity $4,908.00 | cash $4,500.19 | open 1 | closed 75
