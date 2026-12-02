@@ -1,5 +1,5 @@
 {
-  "cash": 4500.185627019603,
+  "cash": 4853.191012761778,
   "positions": [
     {
       "id": "c4bc1a41",
@@ -2381,11 +2381,11 @@
       "entry_time": "2026-12-02T16:55:01.487037+00:00",
       "entry_reason": "swing L1120",
       "underlying_at_entry": 739.1099853515625,
-      "status": "open",
-      "mark": 1.3593951660156038,
-      "exit_price": null,
-      "exit_time": null,
-      "exit_reason": null,
+      "status": "closed",
+      "mark": 1.1834846191405837,
+      "exit_price": 1.1834846191405837,
+      "exit_time": "2026-12-02T18:33:01.313079+00:00",
+      "exit_reason": "runner_floor",
       "signal_symbol": "SPY",
       "setup": "L1120",
       "stop_at_entry": 738.2491157863451,
@@ -2394,7 +2394,7 @@
       "event_day": "",
       "exit_basis": "estimated",
       "runner": true,
-      "fees": 2.04,
+      "fees": 4.08,
       "peak_pct": 1.332292702414758,
       "conviction": "decent 2/4",
       "bb_pct": 0.629,
