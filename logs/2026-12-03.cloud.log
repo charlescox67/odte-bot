@@ -33,3 +33,8 @@ data: Yahoo, option quotes ~20m stale
 SPY: no setup as of 09:24 | warming up (0 bars)
 QQQ: no setup as of 09:24 | warming up (0 bars)
 equity $4,853.19 | cash $4,853.19 | open 0 | closed 76
+data: Yahoo, option quotes ~20m stale
+--- tick 2026-12-03 09:49:00 EST (signals as of 09:29) ---
+SPY: no setup as of 09:29 | warming up (0 bars)
+QQQ: no setup as of 09:29 | warming up (0 bars)
+equity $4,853.19 | cash $4,853.19 | open 0 | closed 76
