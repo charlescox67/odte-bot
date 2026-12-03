@@ -661,3 +661,9 @@ data: Yahoo, option quotes ~20m stale
 SPY: no setup as of 12:44 | trend up | vwap 737.42 | last low 738.84@1210 high 740.00@1225 | close 739.57
 QQQ: no setup as of 12:44 | trend up | vwap 671.95 | last low 672.63@1210 high 674.58@1150 | close 673.76
 equity $4,951.86 | cash $4,635.16 | open 1 | closed 76
+data: Yahoo, option quotes ~20m stale
+--- tick 2026-12-03 13:05:00 EST (signals as of 12:45) ---
+SPY: C setup L1210 stop 738.84 (SPY) — already holding
+QQQ: C setup L1210 stop 672.63 (QQQ) — stop pulled in to 673.00 (pivot 672.63 would cost ~57%)
+QQQ: C setup L1210 stop 672.63 (QQQ) — skipped: conviction 1/4 is below the 2/4 minimum
+equity $4,971.96 | cash $4,635.16 | open 1 | closed 76
