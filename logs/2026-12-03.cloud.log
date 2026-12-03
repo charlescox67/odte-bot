@@ -667,3 +667,8 @@ SPY: C setup L1210 stop 738.84 (SPY) — already holding
 QQQ: C setup L1210 stop 672.63 (QQQ) — stop pulled in to 673.00 (pivot 672.63 would cost ~57%)
 QQQ: C setup L1210 stop 672.63 (QQQ) — skipped: conviction 1/4 is below the 2/4 minimum
 equity $4,971.96 | cash $4,635.16 | open 1 | closed 76
+data: Yahoo, option quotes ~20m stale
+--- tick 2026-12-03 13:06:00 EST (signals as of 12:46) ---
+SPY: C setup L1210 stop 738.84 (SPY) — already holding
+  OPEN  DECENT 2/4 $202 premium (4% of equity) | QQQ261203C00674000 x1 @ ask 2.02 (bid 1.99) QQQ 674.11 | stop 672.63 (delta +0.60) | bands %B 0.84 | vs Dow +0.09%
+equity $4,958.10 | cash $4,432.13 | open 2 | closed 76
