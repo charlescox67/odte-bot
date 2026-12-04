@@ -1,0 +1,30 @@
+data: Yahoo, option quotes ~20m stale
+--- tick 2026-12-04 12:04:35 EST (signals as of 11:44) ---
+event day: NFP (risk x0.5)
+SPY: no setup as of 11:44 | trend none | vwap 731.09 | last low 729.77@1105 high 731.85@1055 | close 731.80
+QQQ: no setup as of 11:44 | trend none | vwap 657.49 | last low 654.70@1100 high 657.34@1055 | close 658.92
+equity $4,757.61 | cash $4,757.61 | open 0 | closed 78
+data: Yahoo, option quotes ~20m stale
+--- tick 2026-12-04 12:05:00 EST (signals as of 11:45) ---
+event day: NFP (risk x0.5)
+SPY: no setup as of 11:45 | trend down | vwap 731.09 | last low 730.32@1130 high 731.85@1055 | close 730.75
+QQQ: no setup as of 11:45 | trend none | vwap 657.49 | last low 656.74@1130 high 657.34@1055 | close 657.58
+equity $4,757.61 | cash $4,757.61 | open 0 | closed 78
+data: Yahoo, option quotes ~20m stale
+--- tick 2026-12-04 12:06:00 EST (signals as of 11:46) ---
+event day: NFP (risk x0.5)
+SPY: no setup as of 11:46 | trend down | vwap 731.09 | last low 730.32@1130 high 731.85@1055 | close 730.75
+QQQ: no setup as of 11:46 | trend none | vwap 657.49 | last low 656.74@1130 high 657.34@1055 | close 657.58
+equity $4,757.61 | cash $4,757.61 | open 0 | closed 78
+data: Yahoo, option quotes ~20m stale
+--- tick 2026-12-04 12:07:00 EST (signals as of 11:47) ---
+event day: NFP (risk x0.5)
+SPY: no setup as of 11:47 | trend down | vwap 731.09 | last low 730.32@1130 high 731.85@1055 | close 730.75
+QQQ: no setup as of 11:47 | trend none | vwap 657.49 | last low 656.74@1130 high 657.34@1055 | close 657.58
+equity $4,757.61 | cash $4,757.61 | open 0 | closed 78
+data: Yahoo, option quotes ~20m stale
+--- tick 2026-12-04 12:08:00 EST (signals as of 11:48) ---
+event day: NFP (risk x0.5)
+SPY: no setup as of 11:48 | trend down | vwap 731.09 | last low 730.32@1130 high 731.85@1055 | close 730.75
+QQQ: no setup as of 11:48 | trend none | vwap 657.56 | last low 656.74@1130 high 657.34@1055 | close 657.58
+equity $4,757.61 | cash $4,757.61 | open 0 | closed 78
