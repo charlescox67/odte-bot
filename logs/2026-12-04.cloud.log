@@ -41,3 +41,10 @@ SPY: no setup as of 11:58 | trend none | vwap 731.10 | last low 730.32@1130 high
 QQQ: C setup L1130 stop 656.74 (QQQ) — stop pulled in to 658.73 (pivot 656.74 would cost ~101%)
 QQQ: C setup L1130 stop 656.74 (QQQ) — already failing on live prices (167% of the room to the stop used since the signal)
 equity $4,757.61 | cash $4,757.61 | open 0 | closed 78
+data: Yahoo, option quotes ~20m stale
+--- tick 2026-12-04 12:23:00 EST (signals as of 12:03) ---
+event day: NFP (risk x0.5)
+SPY: no setup as of 12:03 | trend none | vwap 731.10 | last low 730.66@1145 high 732.09@1135 | close 732.23
+QQQ: C setup L1130 stop 656.74 (QQQ) — stop pulled in to 657.80 (pivot 656.74 would cost ~75%)
+QQQ: C setup L1130 stop 656.74 (QQQ) — already failing on live prices (62% of the room to the stop used since the signal)
+equity $4,757.61 | cash $4,757.61 | open 0 | closed 78
