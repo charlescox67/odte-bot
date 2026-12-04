@@ -34,3 +34,10 @@ event day: NFP (risk x0.5)
 SPY: no setup as of 11:53 | trend none | vwap 731.09 | last low 730.32@1130 high 732.09@1135 | close 731.54
 QQQ: no setup as of 11:53 | trend up | vwap 657.68 | last low 656.74@1130 high 659.44@1135 | close 658.62
 equity $4,757.61 | cash $4,757.61 | open 0 | closed 78
+data: Yahoo, option quotes ~20m stale
+--- tick 2026-12-04 12:18:00 EST (signals as of 11:58) ---
+event day: NFP (risk x0.5)
+SPY: no setup as of 11:58 | trend none | vwap 731.10 | last low 730.32@1130 high 732.09@1135 | close 731.68
+QQQ: C setup L1130 stop 656.74 (QQQ) — stop pulled in to 658.73 (pivot 656.74 would cost ~101%)
+QQQ: C setup L1130 stop 656.74 (QQQ) — already failing on live prices (167% of the room to the stop used since the signal)
+equity $4,757.61 | cash $4,757.61 | open 0 | closed 78
