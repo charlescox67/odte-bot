@@ -54,3 +54,9 @@ event day: NFP (risk x0.5)
 SPY: no setup as of 12:08 | trend up | vwap 731.11 | last low 730.66@1145 high 732.09@1135 | close 731.90
 QQQ: no setup as of 12:08 | trend up | vwap 658.18 | last low 656.74@1130 high 659.44@1135 | close 659.14
 equity $4,757.61 | cash $4,757.61 | open 0 | closed 78
+data: Yahoo, option quotes ~20m stale
+--- tick 2026-12-04 12:33:00 EST (signals as of 12:13) ---
+event day: NFP (risk x0.5)
+SPY: no setup as of 12:13 | trend up | vwap 731.11 | last low 730.66@1145 high 732.79@1155 | close 731.36
+QQQ: no setup as of 12:13 | trend up | vwap 658.18 | last low 656.74@1130 high 660.66@1155 | close 658.25
+equity $4,757.61 | cash $4,757.61 | open 0 | closed 78
