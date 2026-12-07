@@ -1,5 +1,5 @@
 {
-  "cash": 4510.583720281306,
+  "cash": 4215.223720281307,
   "positions": [
     {
       "id": "c4bc1a41",
@@ -2510,7 +2510,7 @@
       "entry_reason": "swing H1210",
       "underlying_at_entry": 642.739990234375,
       "status": "open",
-      "mark": 2.41,
+      "mark": 2.19,
       "exit_price": null,
       "exit_time": null,
       "exit_reason": null,
@@ -2528,6 +2528,38 @@
       "bb_pct": 0.097,
       "bb_squeeze": true,
       "vs_dow_30m": -0.076
+    },
+    {
+      "id": "c9c4d3ec",
+      "symbol": "SPY",
+      "contract": "SPY261207P00720000",
+      "right": "P",
+      "strike": 720.0,
+      "expiry": "2026-12-07",
+      "qty": 2,
+      "entry_price": 1.47,
+      "entry_time": "2026-12-07T17:55:01.624390+00:00",
+      "entry_reason": "swing H1210",
+      "underlying_at_entry": 719.5609130859375,
+      "status": "open",
+      "mark": 1.47,
+      "exit_price": null,
+      "exit_time": null,
+      "exit_reason": null,
+      "signal_symbol": "SPY",
+      "setup": "H1210",
+      "stop_at_entry": 720.8643613617995,
+      "stop_underlying": 720.8643613617995,
+      "spread_at_entry": 0.01,
+      "event_day": "",
+      "exit_basis": "",
+      "runner": false,
+      "fees": 1.36,
+      "peak_pct": 0.0,
+      "conviction": "decent 2/4",
+      "bb_pct": 0.004,
+      "bb_squeeze": false,
+      "vs_dow_30m": 0.004
     }
   ]
 }

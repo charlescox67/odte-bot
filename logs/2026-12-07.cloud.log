@@ -17,3 +17,9 @@ SPY: P setup H1210 stop 722.11 (SPY) — stop pulled in to 721.07 (pivot 722.11 
 SPY: P setup H1210 stop 722.11 (SPY) — skipped: conviction 1/4 is below the 2/4 minimum
 QQQ: no setup as of 12:34 | trend down | vwap 644.45 | last low 643.06@1205 high 645.11@1210 | close 642.55
 equity $4,751.58 | cash $4,510.58 | open 1 | closed 78
+data: Yahoo, option quotes ~20m stale
+--- tick 2026-12-07 12:55:00 EST (signals as of 12:35) ---
+SPY: P setup H1210 stop 722.11 (SPY) — stop pulled in to 720.86 (pivot 722.11 would cost ~88%)
+  OPEN  DECENT 2/4 $294 premium (6% of equity) | SPY261207P00720000 x2 @ ask 1.47 (bid 1.46) SPY 719.56 | stop 720.86 (delta -0.51) | bands %B 0.00 | vs Dow +0.00%
+QQQ: no setup as of 12:35 | trend down | vwap 644.45 | last low 643.06@1205 high 645.11@1210 | close 641.68
+equity $4,728.22 | cash $4,215.22 | open 2 | closed 78
