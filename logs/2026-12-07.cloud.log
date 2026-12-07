@@ -1,0 +1,7 @@
+data: Yahoo, option quotes ~20m stale
+--- tick 2026-12-07 12:51:58 EST (signals as of 12:31) ---
+SPY: P setup H1210 stop 722.11 (SPY) — stop pulled in to 721.59 (pivot 722.11 would cost ~62%)
+SPY: P setup H1210 stop 722.11 (SPY) — skipped: conviction 1/4 is below the 2/4 minimum
+QQQ: P setup H1210 stop 645.11 (QQQ) — stop pulled in to 644.57 (pivot 645.11 would cost ~58%)
+  OPEN  DECENT 2/4 $246 premium (5% of equity) | QQQ261207P00643000 x1 @ ask 2.46 (bid 2.44) QQQ 642.74 | stop 644.57 (delta -0.61) | bands %B 0.10 SQUEEZE | vs Dow -0.08%
+equity $4,756.58 | cash $4,510.58 | open 1 | closed 78
