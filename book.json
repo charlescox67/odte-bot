@@ -1,5 +1,5 @@
 {
-  "cash": 4402.102646062563,
+  "cash": 4523.9233296563125,
   "positions": [
     {
       "id": "c4bc1a41",
@@ -2509,11 +2509,11 @@
       "entry_time": "2026-12-07T17:52:00.528703+00:00",
       "entry_reason": "swing H1210",
       "underlying_at_entry": 642.739990234375,
-      "status": "open",
-      "mark": 1.2871061523437537,
-      "exit_price": null,
-      "exit_time": null,
-      "exit_reason": null,
+      "status": "closed",
+      "mark": 1.228506835937495,
+      "exit_price": 1.228506835937495,
+      "exit_time": "2026-12-07T18:19:01.367930+00:00",
+      "exit_reason": "backstop",
       "signal_symbol": "QQQ",
       "setup": "H1210",
       "stop_at_entry": 644.5697423004907,
@@ -2522,7 +2522,7 @@
       "event_day": "",
       "exit_basis": "estimated",
       "runner": false,
-      "fees": 1.03,
+      "fees": 2.06,
       "peak_pct": 0.0,
       "conviction": "decent 2/4",
       "bb_pct": 0.097,
