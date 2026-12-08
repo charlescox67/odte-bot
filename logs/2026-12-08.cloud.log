@@ -376,3 +376,10 @@ data: Yahoo, option quotes ~20m stale
 SPY: no setup as of 11:24 | trend down | vwap 721.34 | last low 719.36@1105 high 721.52@1050 | close 720.43
 QQQ: no setup as of 11:24 | trend down | vwap 646.55 | last low 643.97@1100 high 647.09@1050 | close 644.95
 equity $4,651.21 | cash $3,956.53 | open 2 | closed 80
+data: Yahoo, option quotes ~20m stale
+--- tick 2026-12-08 11:45:00 EST (signals as of 11:25) ---
+  TRAIL SPY261208P00722000 stop 721.52 -> 720.80
+  CLOSE SPY261208P00722000 x2 @ 2.10 (swing_stop) pnl $+139.44 after $2.72 fees (+51% on the option)
+SPY: no setup as of 11:25 | trend down | vwap 721.34 | last low 719.36@1105 high 720.80@1110 | close 720.30
+QQQ: no setup as of 11:25 | trend down | vwap 646.55 | last low 643.97@1100 high 647.09@1050 | close 644.91
+equity $4,566.41 | cash $4,375.33 | open 1 | closed 81
