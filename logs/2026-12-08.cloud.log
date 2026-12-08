@@ -434,3 +434,8 @@ data: Yahoo, option quotes ~20m stale
 SPY: P setup H1110 stop 720.80 (SPY) — already failing on live prices (327% of the room to the stop used since the signal)
 QQQ: no setup as of 11:39 | trend down | vwap 646.25 | last low 643.97@1100 high 647.09@1050 | close 644.39
 equity $4,514.93 | cash $4,514.93 | open 0 | closed 82
+data: Yahoo, option quotes ~20m stale
+--- tick 2026-12-08 12:04:00 EST (signals as of 11:44) ---
+SPY: no setup as of 11:44 | trend down | vwap 721.29 | last low 719.36@1105 high 720.80@1110 | close 720.34
+QQQ: no setup as of 11:44 | trend down | vwap 646.25 | last low 643.97@1100 high 647.09@1050 | close 645.40
+equity $4,514.93 | cash $4,514.93 | open 0 | closed 82
