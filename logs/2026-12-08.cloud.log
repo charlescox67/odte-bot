@@ -133,3 +133,9 @@ data: Yahoo, option quotes ~20m stale
 SPY: no setup as of 10:36 | trend down | vwap 723.27 | last low 721.64@1015 high 723.49@1015 | close 722.47
 QQQ: no setup as of 10:36 | trend down | vwap 647.95 | last low 645.92@1015 high 648.50@1015 | close 647.03
 equity $4,678.56 | cash $4,244.56 | open 1 | closed 80
+data: Yahoo, option quotes ~20m stale
+--- tick 2026-12-08 10:57:00 EST (signals as of 10:37) ---
+  RUNNER SPY261208P00722000 at +81%: breaking out hard, holding for a deep red candle (keeps 40% of its best, min +30%)
+SPY: no setup as of 10:37 | trend down | vwap 723.24 | last low 721.64@1015 high 723.49@1015 | close 722.47
+QQQ: no setup as of 10:37 | trend down | vwap 647.66 | last low 645.92@1015 high 648.50@1015 | close 647.03
+equity $4,748.40 | cash $4,244.56 | open 1 | closed 80
