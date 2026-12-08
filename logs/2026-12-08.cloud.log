@@ -103,3 +103,8 @@ data: Yahoo, option quotes ~20m stale
   OPEN  GREAT 3/4 $278 premium (6% of equity) | SPY261208P00722000 x2 @ ask 1.39 (bid 1.38) SPY 722.40 | stop 723.49 (delta -0.40) | bands %B 0.52 | vs Dow +0.06%
 QQQ: no setup as of 10:30 | trend down | vwap 648.23 | last low 645.92@1015 high 648.50@1015 | close 646.75
 equity $4,522.56 | cash $4,244.56 | open 1 | closed 80
+data: Yahoo, option quotes ~20m stale
+--- tick 2026-12-08 10:51:00 EST (signals as of 10:31) ---
+SPY: no setup as of 10:31 | trend down | vwap 723.32 | last low 721.64@1015 high 723.49@1015 | close 722.40
+QQQ: no setup as of 10:31 | trend down | vwap 648.23 | last low 645.92@1015 high 648.50@1015 | close 646.75
+equity $4,548.56 | cash $4,244.56 | open 1 | closed 80
