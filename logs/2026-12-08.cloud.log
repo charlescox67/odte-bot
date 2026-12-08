@@ -286,3 +286,8 @@ data: Yahoo, option quotes ~20m stale
 SPY: P setup H1050 stop 721.52 (SPY) — already holding
 QQQ: P setup H1050 stop 647.09 (QQQ) — already holding
 equity $4,752.50 | cash $3,956.53 | open 2 | closed 80
+data: Yahoo, option quotes ~20m stale
+--- tick 2026-12-08 11:27:00 EST (signals as of 11:07) ---
+SPY: P setup H1050 stop 721.52 (SPY) — already holding
+QQQ: P setup H1050 stop 647.09 (QQQ) — already holding
+equity $4,731.16 | cash $3,956.53 | open 2 | closed 80
