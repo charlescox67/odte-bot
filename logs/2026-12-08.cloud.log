@@ -960,3 +960,8 @@ SPY: no setup as of 14:10 | trend up | vwap 721.90 | last low 723.12@1325 high 7
   TRAIL QQQ261208C00648000 stop 647.91 -> 648.40
 QQQ: C setup L1355 stop 648.40 (QQQ) — outside entry window 10:00-14:00
 equity $4,706.16 | cash $4,360.49 | open 1 | closed 83
+data: Yahoo, option quotes ~20m stale
+--- tick 2026-12-08 14:31:00 EST (signals as of 14:11) ---
+SPY: no setup as of 14:11 | trend up | vwap 721.90 | last low 723.12@1325 high 723.82@1345 | close 724.35
+QQQ: C setup L1355 stop 648.40 (QQQ) — outside entry window 10:00-14:00
+equity $4,720.41 | cash $4,360.49 | open 1 | closed 83
