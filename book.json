@@ -1,5 +1,5 @@
 {
-  "cash": 4551.192519109443,
+  "cash": 4292.162519109444,
   "positions": [
     {
       "id": "c4bc1a41",
@@ -2688,6 +2688,38 @@
       "bb_pct": 0.846,
       "bb_squeeze": false,
       "vs_dow_30m": 0.077
+    },
+    {
+      "id": "0a5750ec",
+      "symbol": "SPY",
+      "contract": "SPY261209P00725000",
+      "right": "P",
+      "strike": 725.0,
+      "expiry": "2026-12-09",
+      "qty": 1,
+      "entry_price": 2.58,
+      "entry_time": "2026-12-09T16:35:01.741993+00:00",
+      "entry_reason": "swing H1050",
+      "underlying_at_entry": 724.9450073242188,
+      "status": "open",
+      "mark": 2.58,
+      "exit_price": null,
+      "exit_time": null,
+      "exit_reason": null,
+      "signal_symbol": "SPY",
+      "setup": "H1050",
+      "stop_at_entry": 726.1199951171875,
+      "stop_underlying": 726.1199951171875,
+      "spread_at_entry": 0.01,
+      "event_day": "FOMC",
+      "exit_basis": "",
+      "runner": false,
+      "fees": 1.03,
+      "peak_pct": 0.0,
+      "conviction": "decent 2/4",
+      "bb_pct": 0.289,
+      "bb_squeeze": false,
+      "vs_dow_30m": 0.035
     }
   ]
 }
