@@ -136,3 +136,9 @@ event day: FOMC (risk x1.0)
 SPY: no setup as of 10:44 | trend none | vwap 725.27 | last low - high 727.64@1010 | close 725.20
 QQQ: no setup as of 10:44 | trend up | vwap 652.31 | last low - high 655.39@1010 | close 652.90
 equity $4,551.19 | cash $4,551.19 | open 0 | closed 84
+data: Yahoo, option quotes ~20m stale
+--- tick 2026-12-09 11:09:00 EST (signals as of 10:49) ---
+event day: FOMC (risk x1.0)
+SPY: no setup as of 10:49 | trend none | vwap 725.27 | last low 723.67@1030 high 727.64@1010 | close 725.10
+QQQ: no setup as of 10:49 | trend up | vwap 652.55 | last low - high 655.39@1010 | close 653.21
+equity $4,551.19 | cash $4,551.19 | open 0 | closed 84
