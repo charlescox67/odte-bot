@@ -1,0 +1,30 @@
+data: Yahoo, option quotes ~20m stale
+--- tick 2026-12-09 09:30:00 EST (signals as of 09:10) ---
+event day: FOMC (risk x1.0)
+SPY: no setup as of 09:10 | warming up (0 bars)
+QQQ: no setup as of 09:10 | warming up (0 bars)
+equity $4,551.19 | cash $4,551.19 | open 0 | closed 84
+data: Yahoo, option quotes ~20m stale
+--- tick 2026-12-09 09:31:00 EST (signals as of 09:11) ---
+event day: FOMC (risk x1.0)
+SPY: no setup as of 09:11 | warming up (0 bars)
+QQQ: no setup as of 09:11 | warming up (0 bars)
+equity $4,551.19 | cash $4,551.19 | open 0 | closed 84
+data: Yahoo, option quotes ~20m stale
+--- tick 2026-12-09 09:32:00 EST (signals as of 09:12) ---
+event day: FOMC (risk x1.0)
+SPY: no setup as of 09:12 | warming up (0 bars)
+QQQ: no setup as of 09:12 | warming up (0 bars)
+equity $4,551.19 | cash $4,551.19 | open 0 | closed 84
+data: Yahoo, option quotes ~20m stale
+--- tick 2026-12-09 09:33:00 EST (signals as of 09:13) ---
+event day: FOMC (risk x1.0)
+SPY: no setup as of 09:13 | warming up (0 bars)
+QQQ: no setup as of 09:13 | warming up (0 bars)
+equity $4,551.19 | cash $4,551.19 | open 0 | closed 84
+data: Yahoo, option quotes ~20m stale
+--- tick 2026-12-09 09:34:00 EST (signals as of 09:14) ---
+event day: FOMC (risk x1.0)
+SPY: no setup as of 09:14 | warming up (0 bars)
+QQQ: no setup as of 09:14 | warming up (0 bars)
+equity $4,551.19 | cash $4,551.19 | open 0 | closed 84
