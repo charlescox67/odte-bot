@@ -660,3 +660,9 @@ event day: FOMC (risk x1.0)
 SPY: no setup as of 12:35 | trend down | vwap 724.89 | last low 722.38@1210 high 725.30@1125 | close 722.92
   OPEN  GREAT 3/4 $317 premium (7% of equity) | QQQ261209P00650000 x1 @ ask 3.17 (bid 3.15) QQQ 650.43 | stop 651.47 (delta -0.44) | bands %B 0.21 | vs Dow -0.13% | FOMC
 equity $4,659.13 | cash $3,974.13 | open 2 | closed 84
+data: Yahoo, option quotes ~20m stale
+--- tick 2026-12-09 12:56:00 EST (signals as of 12:36) ---
+event day: FOMC (risk x1.0)
+SPY: no setup as of 12:36 | trend down | vwap 724.89 | last low 722.38@1210 high 725.30@1125 | close 722.92
+QQQ: no setup as of 12:36 | trend down | vwap 652.15 | last low 649.88@1210 high 651.47@1220 | close 650.43
+equity $4,632.13 | cash $3,974.13 | open 2 | closed 84
