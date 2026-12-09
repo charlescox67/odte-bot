@@ -1,5 +1,5 @@
 {
-  "cash": 4249.387372625067,
+  "cash": 4566.3972359063155,
   "positions": [
     {
       "id": "c4bc1a41",
@@ -2701,11 +2701,11 @@
       "entry_time": "2026-12-09T16:35:01.741993+00:00",
       "entry_reason": "swing H1050",
       "underlying_at_entry": 724.9450073242188,
-      "status": "open",
-      "mark": 3.372395263671847,
-      "exit_price": null,
-      "exit_time": null,
-      "exit_reason": null,
+      "status": "closed",
+      "mark": 3.180398632812485,
+      "exit_price": 3.180398632812485,
+      "exit_time": "2026-12-09T18:33:01.452764+00:00",
+      "exit_reason": "swing_stop",
       "signal_symbol": "SPY",
       "setup": "H1050",
       "stop_at_entry": 726.1199951171875,
@@ -2714,7 +2714,7 @@
       "event_day": "FOMC",
       "exit_basis": "estimated",
       "runner": false,
-      "fees": 1.03,
+      "fees": 2.06,
       "peak_pct": 0.5410841357800568,
       "conviction": "decent 2/4",
       "bb_pct": 0.289,
