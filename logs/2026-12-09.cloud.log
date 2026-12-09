@@ -830,3 +830,9 @@ event day: FOMC (risk x1.0)
 SPY: P setup H1245 stop 723.38 (SPY) — outside entry window 10:00-13:00
 QQQ: P setup H1245 stop 651.15 (QQQ) — outside entry window 10:00-13:00
 equity $4,649.33 | cash $3,974.13 | open 2 | closed 84
+data: Yahoo, option quotes ~20m stale
+--- tick 2026-12-09 13:24:00 EST (signals as of 13:04) ---
+event day: FOMC (risk x1.0)
+SPY: P setup H1245 stop 723.38 (SPY) — outside entry window 10:00-13:00
+QQQ: P setup H1245 stop 651.15 (QQQ) — outside entry window 10:00-13:00
+equity $4,651.16 | cash $3,974.13 | open 2 | closed 84
