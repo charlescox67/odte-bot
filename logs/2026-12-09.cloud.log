@@ -804,3 +804,11 @@ event day: FOMC (risk x1.0)
 SPY: no setup as of 12:59 | trend down | vwap 724.01 | last low 722.70@1235 high 725.30@1125 | close 722.66
 QQQ: no setup as of 12:59 | trend down | vwap 652.15 | last low 650.01@1235 high 651.47@1220 | close 650.52
 equity $4,641.26 | cash $3,974.13 | open 2 | closed 84
+data: Yahoo, option quotes ~20m stale
+--- tick 2026-12-09 13:20:00 EST (signals as of 13:00) ---
+event day: FOMC (risk x1.0)
+  TRAIL SPY261209P00725000 stop 725.30 -> 723.38
+SPY: P setup H1245 stop 723.38 (SPY) — outside entry window 10:00-13:00
+  TRAIL QQQ261209P00650000 stop 651.47 -> 651.15
+QQQ: P setup H1245 stop 651.15 (QQQ) — outside entry window 10:00-13:00
+equity $4,634.13 | cash $3,974.13 | open 2 | closed 84
