@@ -82,3 +82,9 @@ event day: FOMC (risk x1.0)
 SPY: no setup as of 09:59 | warming up (5 bars)
 QQQ: no setup as of 09:59 | warming up (5 bars)
 equity $4,551.19 | cash $4,551.19 | open 0 | closed 84
+data: Yahoo, option quotes ~20m stale
+--- tick 2026-12-09 10:24:00 EST (signals as of 10:04) ---
+event day: FOMC (risk x1.0)
+SPY: no setup as of 10:04 | trend up | vwap 725.03 | last low - high - | close 726.96
+QQQ: no setup as of 10:04 | trend up | vwap 650.59 | last low - high - | close 653.41
+equity $4,551.19 | cash $4,551.19 | open 0 | closed 84
