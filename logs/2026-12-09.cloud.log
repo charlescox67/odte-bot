@@ -287,3 +287,9 @@ event day: FOMC (risk x1.0)
 SPY: P setup H1110 stop 725.82 (SPY) — already holding
 QQQ: no setup as of 11:33 | trend none | vwap 653.10 | last low - high 654.60@1110 | close 652.48
 equity $4,585.16 | cash $4,292.16 | open 1 | closed 84
+data: Yahoo, option quotes ~20m stale
+--- tick 2026-12-09 11:54:00 EST (signals as of 11:34) ---
+event day: FOMC (risk x1.0)
+SPY: P setup H1110 stop 725.82 (SPY) — already holding
+QQQ: no setup as of 11:34 | trend none | vwap 653.10 | last low - high 654.60@1110 | close 652.48
+equity $4,588.16 | cash $4,292.16 | open 1 | closed 84
