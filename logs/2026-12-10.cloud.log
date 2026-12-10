@@ -1,0 +1,30 @@
+data: Yahoo, option quotes ~20m stale
+--- tick 2026-12-10 09:56:50 EST (signals as of 09:36) ---
+event day: CPI (risk x0.5)
+SPY: no setup as of 09:36 | warming up (1 bars)
+QQQ: no setup as of 09:36 | warming up (1 bars)
+equity $4,566.40 | cash $4,566.40 | open 0 | closed 86
+data: Yahoo, option quotes ~20m stale
+--- tick 2026-12-10 09:57:00 EST (signals as of 09:37) ---
+event day: CPI (risk x0.5)
+SPY: no setup as of 09:37 | warming up (1 bars)
+QQQ: no setup as of 09:37 | warming up (1 bars)
+equity $4,566.40 | cash $4,566.40 | open 0 | closed 86
+data: Yahoo, option quotes ~20m stale
+--- tick 2026-12-10 09:58:00 EST (signals as of 09:38) ---
+event day: CPI (risk x0.5)
+SPY: no setup as of 09:38 | warming up (1 bars)
+QQQ: no setup as of 09:38 | warming up (1 bars)
+equity $4,566.40 | cash $4,566.40 | open 0 | closed 86
+data: Yahoo, option quotes ~20m stale
+--- tick 2026-12-10 09:59:00 EST (signals as of 09:39) ---
+event day: CPI (risk x0.5)
+SPY: no setup as of 09:39 | warming up (1 bars)
+QQQ: no setup as of 09:39 | warming up (1 bars)
+equity $4,566.40 | cash $4,566.40 | open 0 | closed 86
+data: Yahoo, option quotes ~20m stale
+--- tick 2026-12-10 10:00:00 EST (signals as of 09:40) ---
+event day: CPI (risk x0.5)
+SPY: no setup as of 09:40 | warming up (2 bars)
+QQQ: no setup as of 09:40 | warming up (2 bars)
+equity $4,566.40 | cash $4,566.40 | open 0 | closed 86
