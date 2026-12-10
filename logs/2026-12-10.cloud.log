@@ -182,3 +182,11 @@ SPY: P setup H1110 stop 713.29 (SPY) — already failing on live prices (52% of 
 QQQ: P setup H1110 stop 643.45 (QQQ) — stop pulled in to 643.11 (pivot 643.45 would cost ~50%)
 QQQ: P setup H1110 stop 643.45 (QQQ) — skipped: conviction 1/4 is below the 2/4 minimum
 equity $4,566.40 | cash $4,566.40 | open 0 | closed 86
+data: Yahoo, option quotes ~20m stale
+--- tick 2026-12-10 12:10:00 EST (signals as of 11:50) ---
+event day: CPI (risk x0.5)
+SPY: P setup H1110 stop 713.29 (SPY) — stop pulled in to 711.78 (pivot 713.29 would cost ~78%)
+SPY: P setup H1110 stop 713.29 (SPY) — skipped: conviction 1/4 is below the 2/4 minimum
+QQQ: P setup H1135 stop 642.66 (QQQ) — stop pulled in to 641.98 (pivot 642.66 would cost ~58%)
+QQQ: P setup H1135 stop 642.66 (QQQ) — ask 2.10 too expensive for the risk budget
+equity $4,566.40 | cash $4,566.40 | open 0 | closed 86
