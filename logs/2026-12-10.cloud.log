@@ -28,3 +28,9 @@ event day: CPI (risk x0.5)
 SPY: no setup as of 09:40 | warming up (2 bars)
 QQQ: no setup as of 09:40 | warming up (2 bars)
 equity $4,566.40 | cash $4,566.40 | open 0 | closed 86
+data: Yahoo, option quotes ~20m stale
+--- tick 2026-12-10 10:05:00 EST (signals as of 09:45) ---
+event day: CPI (risk x0.5)
+SPY: no setup as of 09:45 | warming up (3 bars)
+QQQ: no setup as of 09:45 | warming up (3 bars)
+equity $4,566.40 | cash $4,566.40 | open 0 | closed 86
