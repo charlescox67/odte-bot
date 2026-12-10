@@ -399,3 +399,9 @@ event day: CPI (risk x0.5)
 SPY: no setup as of 13:35 | trend down | vwap 712.40 | last low 705.86@1305 high 711.97@1200 | close 705.37
 QQQ: no setup as of 13:35 | trend down | vwap 641.33 | last low 635.47@1305 high 640.30@1230 | close 634.44
 equity $4,667.34 | cash $4,667.34 | open 0 | closed 87
+data: Yahoo, option quotes ~20m stale
+--- tick 2026-12-10 14:00:00 EST (signals as of 13:40) ---
+event day: CPI (risk x0.5)
+SPY: no setup as of 13:40 | trend down | vwap 712.37 | last low 705.86@1305 high 711.97@1200 | close 705.47
+QQQ: no setup as of 13:40 | trend down | vwap 641.33 | last low 635.47@1305 high 640.30@1230 | close 634.48
+equity $4,667.34 | cash $4,667.34 | open 0 | closed 87
