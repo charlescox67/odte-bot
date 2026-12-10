@@ -435,3 +435,9 @@ event day: CPI (risk x0.5)
 SPY: P setup H1350 stop 707.00 (SPY) — outside entry window 10:00-14:00
 QQQ: P setup H1350 stop 636.33 (QQQ) — outside entry window 10:00-14:00
 equity $4,667.34 | cash $4,667.34 | open 0 | closed 87
+data: Yahoo, option quotes ~20m stale
+--- tick 2026-12-10 14:30:00 EST (signals as of 14:10) ---
+event day: CPI (risk x0.5)
+SPY: no setup as of 14:10 | trend down | vwap 712.08 | last low 704.86@1340 high 707.00@1350 | close 705.98
+QQQ: no setup as of 14:10 | trend down | vwap 640.95 | last low 633.74@1340 high 636.33@1350 | close 635.03
+equity $4,667.34 | cash $4,667.34 | open 0 | closed 87
