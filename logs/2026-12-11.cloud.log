@@ -234,3 +234,9 @@ data: Yahoo, option quotes ~20m stale
 SPY: C setup L1300 stop 709.14 (SPY) — already holding
 QQQ: no setup as of 13:19 | trend up | vwap 640.82 | last low 641.37@1225 high 643.94@1255 | close 644.10
 equity $4,569.95 | cash $4,159.95 | open 2 | closed 87
+data: Yahoo, option quotes ~20m stale
+--- tick 2026-12-11 13:40:00 EST (signals as of 13:20) ---
+SPY: no setup as of 13:20 | trend up | vwap 707.72 | last low 709.14@1300 high 709.92@1250 | close 709.37
+  TRAIL QQQ261211C00643000 stop 641.37 -> 642.91
+QQQ: no setup as of 13:20 | trend up | vwap 640.82 | last low 642.91@1305 high 643.94@1255 | close 643.19
+equity $4,604.95 | cash $4,159.95 | open 2 | closed 87
