@@ -1,0 +1,33 @@
+data: Yahoo, option quotes ~20m stale
+--- tick 2026-12-11 12:30:59 EST (signals as of 12:10) ---
+SPY: C setup L1150 stop 708.16 (SPY) — stop pulled in to 708.65 (pivot 708.16 would cost ~60%)
+SPY: C setup L1150 stop 708.16 (SPY) — already failing on live prices (96% of the room to the stop used since the signal)
+QQQ: C setup L1150 stop 640.84 (QQQ) — stop pulled in to 642.22 (pivot 640.84 would cost ~82%)
+QQQ: C setup L1150 stop 640.84 (QQQ) — already failing on live prices (100% of the room to the stop used since the signal)
+equity $4,667.34 | cash $4,667.34 | open 0 | closed 87
+data: Yahoo, option quotes ~20m stale
+--- tick 2026-12-11 12:32:00 EST (signals as of 12:12) ---
+SPY: C setup L1150 stop 708.16 (SPY) — stop pulled in to 708.48 (pivot 708.16 would cost ~54%)
+SPY: C setup L1150 stop 708.16 (SPY) — already failing on live prices (63% of the room to the stop used since the signal)
+QQQ: C setup L1150 stop 640.84 (QQQ) — stop pulled in to 642.00 (pivot 640.84 would cost ~78%)
+QQQ: C setup L1150 stop 640.84 (QQQ) — already failing on live prices (58% of the room to the stop used since the signal)
+equity $4,667.34 | cash $4,667.34 | open 0 | closed 87
+data: Yahoo, option quotes ~20m stale
+--- tick 2026-12-11 12:33:00 EST (signals as of 12:13) ---
+SPY: C setup L1150 stop 708.16 (SPY) — stop pulled in to 708.50 (pivot 708.16 would cost ~56%)
+SPY: C setup L1150 stop 708.16 (SPY) — already failing on live prices (76% of the room to the stop used since the signal)
+QQQ: C setup L1150 stop 640.84 (QQQ) — stop pulled in to 641.93 (pivot 640.84 would cost ~75%)
+QQQ: C setup L1150 stop 640.84 (QQQ) — already failing on live prices (65% of the room to the stop used since the signal)
+equity $4,667.34 | cash $4,667.34 | open 0 | closed 87
+data: Yahoo, option quotes ~20m stale
+--- tick 2026-12-11 12:34:00 EST (signals as of 12:14) ---
+SPY: C setup L1150 stop 708.16 (SPY) — stop pulled in to 708.46 (pivot 708.16 would cost ~54%)
+SPY: C setup L1150 stop 708.16 (SPY) — already failing on live prices (53% of the room to the stop used since the signal)
+QQQ: C setup L1150 stop 640.84 (QQQ) — stop pulled in to 641.95 (pivot 640.84 would cost ~76%)
+QQQ: C setup L1150 stop 640.84 (QQQ) — skipped: conviction 0/4 is below the 2/4 minimum
+equity $4,667.34 | cash $4,667.34 | open 0 | closed 87
+data: Yahoo, option quotes ~20m stale
+--- tick 2026-12-11 12:35:00 EST (signals as of 12:15) ---
+SPY: no setup as of 12:15 | trend up | vwap 707.63 | last low 708.16@1150 high 711.43@1130 | close 709.67
+QQQ: no setup as of 12:15 | trend up | vwap 640.79 | last low 640.84@1150 high 645.28@1130 | close 643.25
+equity $4,667.34 | cash $4,667.34 | open 0 | closed 87
