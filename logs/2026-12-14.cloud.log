@@ -108,3 +108,8 @@ data: Yahoo, option quotes ~20m stale
 SPY: P setup H1500 stop 702.55 (SPY) — outside entry window 10:00-14:00
 QQQ: P setup H1500 stop 638.01 (QQQ) — outside entry window 10:00-14:00
 equity $4,457.68 | cash $4,457.68 | open 0 | closed 89
+data: Yahoo, option quotes ~20m stale
+--- tick 2026-12-14 15:52:00 EST (signals as of 15:32) ---
+SPY: no setup as of 15:32 | trend down | vwap 703.38 | last low 701.49@1430 high 702.55@1500 | close 700.78
+QQQ: no setup as of 15:32 | trend down | vwap 642.79 | last low 636.58@1430 high 638.01@1500 | close 636.35
+equity $4,457.68 | cash $4,457.68 | open 0 | closed 89
