@@ -254,3 +254,11 @@ SPY: P setup H1150 stop 695.75 (SPY) — ask 2.02 too expensive for the risk bud
 QQQ: P setup H1150 stop 635.31 (QQQ) — stop pulled in to 634.88 (pivot 635.31 would cost ~56%)
 QQQ: P setup H1150 stop 635.31 (QQQ) — skipped: conviction 1/4 is below the 2/4 minimum
 equity $4,457.68 | cash $4,457.68 | open 0 | closed 89
+data: Yahoo, option quotes ~20m stale
+--- tick 2026-12-15 12:36:26 EST (signals as of 12:16) ---
+event day: PPI (risk x0.5)
+SPY: P setup H1150 stop 695.75 (SPY) — stop pulled in to 694.80 (pivot 695.75 would cost ~72%)
+  OPEN  GREAT 3/4 $153 premium (3% of equity) | SPY261215P00693000 x1 @ ask 1.53 (bid 1.52) SPY 693.24 | stop 694.80 (delta -0.44) | bands %B 0.09 SQUEEZE | vs Dow +0.07% | PPI
+QQQ: P setup H1150 stop 635.31 (QQQ) — stop pulled in to 634.63 (pivot 635.31 would cost ~61%)
+QQQ: P setup H1150 stop 635.31 (QQQ) — ask 2.03 too expensive for the risk budget
+equity $4,456.65 | cash $4,303.65 | open 1 | closed 89
