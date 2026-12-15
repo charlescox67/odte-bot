@@ -464,3 +464,10 @@ event day: PPI (risk x0.5)
 SPY: no setup as of 12:50 | trend down | vwap 696.65 | last low 693.73@1140 high 695.75@1150 | close 692.83
 QQQ: no setup as of 12:50 | trend down | vwap 634.11 | last low 632.66@1140 high 633.37@1225 | close 632.72
 equity $4,340.17 | cash $4,340.17 | open 0 | closed 91
+data: Yahoo, option quotes ~20m stale
+--- tick 2026-12-15 13:15:00 EST (signals as of 12:55) ---
+event day: PPI (risk x0.5)
+SPY: no setup as of 12:55 | trend down | vwap 696.60 | last low 693.73@1140 high 695.75@1150 | close 692.05
+QQQ: P setup H1225 stop 633.37 (QQQ) — stop pulled in to 633.23 (pivot 633.37 would cost ~49%)
+QQQ: P setup H1225 stop 633.37 (QQQ) — already failing on live prices (125% of the room to the stop used since the signal)
+equity $4,340.17 | cash $4,340.17 | open 0 | closed 91
