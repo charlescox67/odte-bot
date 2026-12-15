@@ -445,3 +445,9 @@ event day: PPI (risk x0.5)
 SPY: no setup as of 12:45 | trend down | vwap 696.69 | last low 693.73@1140 high 695.75@1150 | close 692.83
 QQQ: no setup as of 12:45 | trend down | vwap 634.11 | last low 632.66@1140 high 633.37@1225 | close 632.38
 equity $4,365.15 | cash $4,273.95 | open 1 | closed 90
+data: Yahoo, option quotes ~20m stale
+--- tick 2026-12-15 13:06:00 EST (signals as of 12:46) ---
+event day: PPI (risk x0.5)
+SPY: no setup as of 12:46 | trend down | vwap 696.69 | last low 693.73@1140 high 695.75@1150 | close 692.83
+QQQ: no setup as of 12:46 | trend down | vwap 634.11 | last low 632.66@1140 high 633.37@1225 | close 632.38
+equity $4,358.27 | cash $4,273.95 | open 1 | closed 90
