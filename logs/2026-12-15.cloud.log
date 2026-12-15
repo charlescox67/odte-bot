@@ -427,3 +427,9 @@ SPY: no setup as of 12:42 | trend down | vwap 696.73 | last low 693.73@1140 high
   CLOSE QQQ261215P00632000 x1 @ 1.12 (swing_stop) pnl $-29.70 after $2.06 fees (-20% on the option)
 QQQ: P setup H1225 stop 633.37 (QQQ) — already failing on live prices (111% of the room to the stop used since the signal)
 equity $4,393.25 | cash $4,273.95 | open 1 | closed 90
+data: Yahoo, option quotes ~20m stale
+--- tick 2026-12-15 13:03:00 EST (signals as of 12:43) ---
+event day: PPI (risk x0.5)
+SPY: no setup as of 12:43 | trend down | vwap 696.73 | last low 693.73@1140 high 695.75@1150 | close 692.55
+QQQ: P setup H1225 stop 633.37 (QQQ) — already failing on live prices (101% of the room to the stop used since the signal)
+equity $4,394.23 | cash $4,273.95 | open 1 | closed 90
