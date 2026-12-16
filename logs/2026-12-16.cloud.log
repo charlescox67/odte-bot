@@ -49,3 +49,8 @@ SPY: no setup as of 11:10 | trend down | vwap 690.68 | last low 689.35@1040 high
 QQQ: P setup H1055 stop 633.46 (QQQ) — stop pulled in to 631.13 (pivot 633.46 would cost ~93%)
   OPEN  DECENT 2/4 $198 premium (5% of equity) | QQQ261216P00629000 x1 @ ask 1.98 (bid 1.97) QQQ 628.93 | stop 631.13 (delta -0.41) | bands %B 0.00 | vs Dow -0.61%
 equity $4,339.14 | cash $4,141.14 | open 1 | closed 91
+data: Yahoo, option quotes ~20m stale
+--- tick 2026-12-16 11:31:00 EST (signals as of 11:11) ---
+SPY: no setup as of 11:11 | trend down | vwap 690.64 | last low 689.35@1040 high 691.47@1055 | close 688.74
+QQQ: no setup as of 11:11 | trend down | vwap 632.60 | last low 631.00@1040 high 633.46@1055 | close 628.93
+equity $4,349.04 | cash $4,141.14 | open 1 | closed 91
