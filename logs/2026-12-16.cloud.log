@@ -440,3 +440,9 @@ SPY: C setup L1230 stop 691.85 (SPY) — already holding
 QQQ: C setup L1230 stop 631.91 (QQQ) — stop pulled in to 633.28 (pivot 631.91 would cost ~90%)
 QQQ: C setup L1230 stop 631.91 (QQQ) — already failing on live prices (64% of the room to the stop used since the signal)
 equity $4,284.42 | cash $3,988.50 | open 1 | closed 92
+data: Yahoo, option quotes ~20m stale
+--- tick 2026-12-16 13:07:00 EST (signals as of 12:47) ---
+SPY: C setup L1230 stop 691.85 (SPY) — already holding
+QQQ: C setup L1230 stop 631.91 (QQQ) — stop pulled in to 633.52 (pivot 631.91 would cost ~98%)
+QQQ: C setup L1230 stop 631.91 (QQQ) — already failing on live prices (58% of the room to the stop used since the signal)
+equity $4,316.34 | cash $3,988.50 | open 1 | closed 92
