@@ -540,3 +540,8 @@ SPY: C setup L1300 stop 692.47 (SPY) — stop pulled in to 693.67 (pivot 692.47 
   OPEN  GREAT 3/4 $270 premium (6% of equity) | SPY261216C00695000 x3 @ ask 0.90 (bid 0.89) SPY 694.63 | stop 693.67 (delta +0.42) | bands %B 1.08 SQUEEZE | vs Dow +0.11%
 QQQ: no setup as of 13:40 | trend up | vwap 631.98 | last low 632.86@1320 high 634.35@1310 | close 635.88
 equity $4,239.58 | cash $3,969.58 | open 1 | closed 93
+data: Yahoo, option quotes ~20m stale
+--- tick 2026-12-16 14:01:00 EST (signals as of 13:41) ---
+SPY: no setup as of 13:41 | trend up | vwap 692.41 | last low 692.47@1300 high 693.71@1310 | close 694.63
+QQQ: no setup as of 13:41 | trend up | vwap 631.98 | last low 632.86@1320 high 634.35@1310 | close 635.88
+equity $4,308.58 | cash $3,969.58 | open 1 | closed 93
