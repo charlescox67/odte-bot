@@ -684,3 +684,8 @@ data: Yahoo, option quotes ~20m stale
 SPY: C setup L1340 stop 716.52 (SPY) — already failing on live prices (109% of the room to the stop used since the signal)
 QQQ: no setup as of 13:59 | trend up | vwap 661.98 | last low 664.51@1340 high 665.60@1330 | close 665.17
 equity $4,714.05 | cash $4,714.05 | open 0 | closed 97
+data: Yahoo, option quotes ~20m stale
+--- tick 2026-12-17 14:24:00 EST (signals as of 14:04) ---
+SPY: no setup as of 14:04 | trend up | vwap 714.73 | last low 716.52@1340 high 717.85@1330 | close 717.09
+QQQ: no setup as of 14:04 | trend up | vwap 661.99 | last low 664.51@1340 high 665.60@1330 | close 665.02
+equity $4,714.05 | cash $4,714.05 | open 0 | closed 97
