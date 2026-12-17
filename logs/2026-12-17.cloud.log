@@ -149,3 +149,8 @@ SPY: C setup L1100 stop 711.94 (SPY) — stop pulled in to 712.51 (pivot 711.94 
   OPEN  DECENT 2/4 $280 premium (6% of equity) | SPY261217C00714000 x2 @ ask 1.40 (bid 1.39) SPY 713.76 | stop 712.51 (delta +0.51) | bands %B 0.86 | vs Dow +0.10%
 QQQ: no setup as of 11:15 | trend up | vwap 658.35 | last low 657.34@1035 high 659.97@1050 | close 661.11
 equity $4,554.34 | cash $4,274.34 | open 1 | closed 94
+data: Yahoo, option quotes ~20m stale
+--- tick 2026-12-17 11:36:00 EST (signals as of 11:16) ---
+SPY: no setup as of 11:16 | trend up | vwap 711.66 | last low 711.94@1100 high 712.90@1050 | close 713.76
+QQQ: no setup as of 11:16 | trend up | vwap 658.35 | last low 657.34@1035 high 659.97@1050 | close 661.11
+equity $4,572.34 | cash $4,274.34 | open 1 | closed 94
