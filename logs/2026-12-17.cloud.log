@@ -317,3 +317,8 @@ SPY: C setup L1220 stop 714.75 (SPY) — stop pulled in to 714.94 (pivot 714.75 
 QQQ: C setup L1215 stop 662.39 (QQQ) — stop pulled in to 662.40 (pivot 662.39 would cost ~45%)
   OPEN  DECENT 2/4 $296 premium (6% of equity) | QQQ261217C00664000 x2 @ ask 1.48 (bid 1.47) QQQ 663.76 | stop 662.40 (delta +0.49) | bands %B 0.76 | vs Dow +0.06%
 equity $4,726.26 | cash $4,168.26 | open 2 | closed 95
+data: Yahoo, option quotes ~20m stale
+--- tick 2026-12-17 12:56:00 EST (signals as of 12:36) ---
+SPY: no setup as of 12:36 | trend up | vwap 714.04 | last low 714.75@1220 high 716.53@1205 | close 716.08
+QQQ: no setup as of 12:36 | trend up | vwap 661.13 | last low 662.39@1215 high 664.30@1205 | close 663.76
+equity $4,746.26 | cash $4,168.26 | open 2 | closed 95
