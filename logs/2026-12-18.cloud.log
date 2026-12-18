@@ -868,3 +868,11 @@ SPY: no setup as of 14:46 | trend up | vwap 725.38 | last low 725.60@1420 high 7
   CLOSE QQQ261218C00675000 x2 @ 1.70 (eod) pnl $+57.28 after $2.72 fees (+21% on the option)
 QQQ: C setup L1420 stop 675.41 (QQQ) — outside entry window 10:00-14:00
 equity $4,585.23 | cash $4,585.23 | open 0 | closed 100
+data: Yahoo, option quotes ~20m stale
+--- tick 2026-12-18 15:07:00 EST (signals as of 14:47) ---
+SPY: no setup as of 14:47 | trend up | vwap 725.38 | last low 725.60@1420 high 726.31@1425 | close 726.63
+QQQ: C setup L1420 stop 675.41 (QQQ) — outside entry window 10:00-14:00
+equity $4,585.23 | cash $4,585.23 | open 0 | closed 100
+15:08:00 ET  state branch will not sync — standing down rather than trading a stale book
+15:09:00 ET  state branch will not sync — standing down rather than trading a stale book
+15:10:00 ET  state branch will not sync — standing down rather than trading a stale book
