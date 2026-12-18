@@ -829,3 +829,8 @@ SPY: no setup as of 14:35 | trend none | vwap 725.37 | last low 725.60@1420 high
   TRAIL QQQ261218C00675000 stop 675.23 -> 675.41
 QQQ: no setup as of 14:35 | trend up | vwap 673.18 | last low 675.41@1420 high 676.89@1400 | close 675.98
 equity $4,518.59 | cash $4,246.59 | open 1 | closed 99
+data: Yahoo, option quotes ~20m stale
+--- tick 2026-12-18 14:57:00 EST (signals as of 14:37) ---
+SPY: no setup as of 14:37 | trend none | vwap 725.37 | last low 725.60@1420 high 726.93@1400 | close 726.01
+QQQ: no setup as of 14:37 | trend up | vwap 673.18 | last low 675.41@1420 high 676.89@1400 | close 675.98
+equity $4,556.59 | cash $4,246.59 | open 1 | closed 99
