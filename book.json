@@ -3189,7 +3189,7 @@
       "signal_symbol": "QQQ",
       "setup": "L1255",
       "stop_at_entry": 674.3250122070312,
-      "stop_underlying": 675.22998046875,
+      "stop_underlying": 675.4099731445312,
       "spread_at_entry": 0.01,
       "event_day": "",
       "exit_basis": "quote",
