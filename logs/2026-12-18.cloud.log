@@ -331,3 +331,9 @@ SPY: C setup L1205 stop 726.96 (SPY) — stop pulled in to 727.20 (pivot 726.96 
 SPY: C setup L1205 stop 726.96 (SPY) — already failing on live prices (152% of the room to the stop used since the signal)
 QQQ: no setup as of 12:25 | trend up | vwap 672.46 | last low 672.47@1120 high 676.92@1205 | close 676.84
 equity $4,647.50 | cash $4,306.37 | open 1 | closed 98
+data: Yahoo, option quotes ~20m stale
+--- tick 2026-12-18 12:46:00 EST (signals as of 12:26) ---
+SPY: C setup L1205 stop 726.96 (SPY) — stop pulled in to 727.18 (pivot 726.96 would cost ~55%)
+SPY: C setup L1205 stop 726.96 (SPY) — already failing on live prices (164% of the room to the stop used since the signal)
+QQQ: no setup as of 12:26 | trend up | vwap 672.47 | last low 672.47@1120 high 676.92@1205 | close 676.84
+equity $4,653.38 | cash $4,306.37 | open 1 | closed 98
