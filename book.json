@@ -1,5 +1,5 @@
 {
-  "cash": 4527.953344304759,
+  "cash": 4246.59334430476,
   "positions": [
     {
       "id": "c4bc1a41",
@@ -3168,6 +3168,38 @@
       "bb_pct": 0.834,
       "bb_squeeze": false,
       "vs_dow_30m": 0.089
+    },
+    {
+      "id": "8387ec14",
+      "symbol": "QQQ",
+      "contract": "QQQ261218C00675000",
+      "right": "C",
+      "strike": 675.0,
+      "expiry": "2026-12-18",
+      "qty": 2,
+      "entry_price": 1.4,
+      "entry_time": "2026-12-18T18:40:02.214255+00:00",
+      "entry_reason": "swing L1255",
+      "underlying_at_entry": 675.4500122070312,
+      "status": "open",
+      "mark": 1.4,
+      "exit_price": null,
+      "exit_time": null,
+      "exit_reason": null,
+      "signal_symbol": "QQQ",
+      "setup": "L1255",
+      "stop_at_entry": 674.3250122070312,
+      "stop_underlying": 674.3250122070312,
+      "spread_at_entry": 0.01,
+      "event_day": "",
+      "exit_basis": "",
+      "runner": false,
+      "fees": 1.36,
+      "peak_pct": 0.0,
+      "conviction": "decent 2/4",
+      "bb_pct": 0.462,
+      "bb_squeeze": true,
+      "vs_dow_30m": 0.191
     }
   ]
 }
