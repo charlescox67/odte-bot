@@ -663,3 +663,8 @@ data: Yahoo, option quotes ~20m stale
 SPY: C setup L1335 stop 725.63 (SPY) — outside entry window 10:00-14:00
 QQQ: C setup L1335 stop 675.23 (QQQ) — outside entry window 10:00-14:00
 equity $4,528.91 | cash $4,246.59 | open 1 | closed 99
+data: Yahoo, option quotes ~20m stale
+--- tick 2026-12-18 14:23:00 EST (signals as of 14:03) ---
+SPY: C setup L1335 stop 725.63 (SPY) — outside entry window 10:00-14:00
+QQQ: C setup L1335 stop 675.23 (QQQ) — outside entry window 10:00-14:00
+equity $4,533.13 | cash $4,246.59 | open 1 | closed 99
