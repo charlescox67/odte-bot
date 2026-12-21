@@ -305,3 +305,8 @@ SPY: P setup H1200 stop 729.72 (SPY) — stop pulled in to 729.56 (pivot 729.72 
 SPY: P setup H1200 stop 729.72 (SPY) — already failing on live prices (104% of the room to the stop used since the signal)
 QQQ: no setup as of 12:15 | trend down | vwap 675.68 | last low 673.67@1155 high 675.07@1200 | close 673.72
 equity $4,477.81 | cash $4,477.81 | open 0 | closed 101
+data: Yahoo, option quotes ~20m stale
+--- tick 2026-12-21 12:40:00 EST (signals as of 12:20) ---
+SPY: no setup as of 12:20 | trend down | vwap 730.44 | last low 728.92@1155 high 729.72@1200 | close 728.49
+QQQ: no setup as of 12:20 | trend down | vwap 675.66 | last low 673.67@1155 high 675.07@1200 | close 673.77
+equity $4,477.81 | cash $4,477.81 | open 0 | closed 101
