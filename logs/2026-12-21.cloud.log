@@ -153,3 +153,8 @@ data: Yahoo, option quotes ~20m stale
 SPY: no setup as of 11:45 | trend down | vwap 731.06 | last low 728.71@1010 high 733.10@1055 | close 729.41
 QQQ: P setup H1130 stop 675.02 (QQQ) — already failing on live prices (96% of the room to the stop used since the signal)
 equity $4,585.23 | cash $4,585.23 | open 0 | closed 100
+data: Yahoo, option quotes ~20m stale
+--- tick 2026-12-21 12:06:00 EST (signals as of 11:46) ---
+SPY: no setup as of 11:46 | trend down | vwap 731.05 | last low 728.71@1010 high 733.10@1055 | close 729.41
+  OPEN  DECENT 2/4 $256 premium (6% of equity) | QQQ261221P00674000 x2 @ ask 1.28 (bid 1.27) QQQ 674.24 | stop 675.02 (delta -0.48) | bands %B 0.15 | vs Dow +0.08%
+equity $4,583.87 | cash $4,327.87 | open 1 | closed 100
