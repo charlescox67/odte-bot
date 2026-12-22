@@ -1,5 +1,5 @@
 {
-  "cash": 4037.958373601642,
+  "cash": 3780.918373601642,
   "positions": [
     {
       "id": "c4bc1a41",
@@ -3310,14 +3310,14 @@
       "entry_reason": "swing H1045",
       "underlying_at_entry": 726.6199951171875,
       "status": "open",
-      "mark": 1.72,
+      "mark": 1.66,
       "exit_price": null,
       "exit_time": null,
       "exit_reason": null,
       "signal_symbol": "SPY",
       "setup": "H1045",
       "stop_at_entry": 727.7088840060763,
-      "stop_underlying": 727.7088840060763,
+      "stop_underlying": 727.280029296875,
       "spread_at_entry": 0.01,
       "event_day": "",
       "exit_basis": "quote",
@@ -3328,6 +3328,38 @@
       "bb_pct": 0.283,
       "bb_squeeze": false,
       "vs_dow_30m": -0.07
+    },
+    {
+      "id": "635eda06",
+      "symbol": "QQQ",
+      "contract": "QQQ261222P00664000",
+      "right": "P",
+      "strike": 664.0,
+      "expiry": "2026-12-22",
+      "qty": 3,
+      "entry_price": 0.85,
+      "entry_time": "2026-12-22T17:25:02.526177+00:00",
+      "entry_reason": "swing H1150",
+      "underlying_at_entry": 664.2750244140625,
+      "status": "open",
+      "mark": 0.85,
+      "exit_price": null,
+      "exit_time": null,
+      "exit_reason": null,
+      "signal_symbol": "QQQ",
+      "setup": "H1150",
+      "stop_at_entry": 665.3524892027949,
+      "stop_underlying": 665.3524892027949,
+      "spread_at_entry": 0.01,
+      "event_day": "",
+      "exit_basis": "",
+      "runner": false,
+      "fees": 2.04,
+      "peak_pct": 0.0,
+      "conviction": "decent 2/4",
+      "bb_pct": 0.039,
+      "bb_squeeze": false,
+      "vs_dow_30m": -0.082
     }
   ]
 }

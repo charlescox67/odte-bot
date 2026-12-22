@@ -389,3 +389,10 @@ data: Yahoo, option quotes ~20m stale
 SPY: no setup as of 12:04 | trend down | vwap 727.03 | last low 725.71@1120 high 728.23@1045 | close 726.65
 QQQ: no setup as of 12:04 | trend none | vwap 665.83 | last low 664.50@1120 high 667.60@1105 | close 665.96
 equity $4,381.96 | cash $4,037.96 | open 1 | closed 103
+data: Yahoo, option quotes ~20m stale
+--- tick 2026-12-22 12:25:00 EST (signals as of 12:05) ---
+  TRAIL SPY261222P00727000 stop 727.71 -> 727.28
+SPY: P setup H1150 stop 727.28 (SPY) — already holding
+QQQ: P setup H1150 stop 667.04 (QQQ) — stop pulled in to 665.35 (pivot 667.04 would cost ~115%)
+  OPEN  DECENT 2/4 $255 premium (6% of equity) | QQQ261222P00664000 x3 @ ask 0.85 (bid 0.84) QQQ 664.28 | stop 665.35 (delta -0.35) | bands %B 0.04 | vs Dow -0.08%
+equity $4,367.92 | cash $3,780.92 | open 2 | closed 103
