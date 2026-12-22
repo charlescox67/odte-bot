@@ -1,5 +1,5 @@
 {
-  "cash": 3965.629106023519,
+  "cash": 4189.072035711031,
   "positions": [
     {
       "id": "c4bc1a41",
@@ -3309,11 +3309,11 @@
       "entry_time": "2026-12-22T16:36:01.875333+00:00",
       "entry_reason": "swing H1045",
       "underlying_at_entry": 726.6199951171875,
-      "status": "open",
-      "mark": 1.208034179687511,
-      "exit_price": null,
-      "exit_time": null,
-      "exit_reason": null,
+      "status": "closed",
+      "mark": 1.12401464843756,
+      "exit_price": 1.12401464843756,
+      "exit_time": "2026-12-22T18:05:01.617990+00:00",
+      "exit_reason": "time_stop",
       "signal_symbol": "SPY",
       "setup": "H1045",
       "stop_at_entry": 727.7088840060763,
@@ -3322,7 +3322,7 @@
       "event_day": "",
       "exit_basis": "estimated",
       "runner": false,
-      "fees": 1.36,
+      "fees": 2.72,
       "peak_pct": 0.42857142857142866,
       "conviction": "decent 2/4",
       "bb_pct": 0.283,
