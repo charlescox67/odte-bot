@@ -532,3 +532,8 @@ SPY: P setup H1150 stop 727.28 (SPY) — already holding
   CLOSE QQQ261222P00664000 x3 @ 0.62 (swing_stop) pnl $-72.33 after $4.08 fees (-27% on the option)
 QQQ: no setup as of 12:32 | trend down | vwap 665.80 | last low 664.07@1200 high 667.04@1150 | close 663.50
 equity $4,226.67 | cash $3,965.63 | open 1 | closed 104
+data: Yahoo, option quotes ~20m stale
+--- tick 2026-12-22 12:53:00 EST (signals as of 12:33) ---
+SPY: P setup H1150 stop 727.28 (SPY) — already holding
+QQQ: no setup as of 12:33 | trend down | vwap 665.79 | last low 664.07@1200 high 667.04@1150 | close 663.50
+equity $4,233.93 | cash $3,965.63 | open 1 | closed 104
