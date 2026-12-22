@@ -147,3 +147,9 @@ SPY: P setup H1045 stop 728.23 (SPY) — stop pulled in to 727.89 (pivot 728.23 
 SPY: P setup H1045 stop 728.23 (SPY) — skipped: conviction 1/4 is below the 2/4 minimum
 QQQ: no setup as of 11:15 | trend down | vwap 666.81 | last low 666.81@1035 high 668.46@1050 | close 665.72
 equity $4,421.95 | cash $4,252.35 | open 1 | closed 102
+data: Yahoo, option quotes ~20m stale
+--- tick 2026-12-22 11:36:00 EST (signals as of 11:16) ---
+SPY: P setup H1045 stop 728.23 (SPY) — stop pulled in to 727.71 (pivot 728.23 would cost ~67%)
+  OPEN  DECENT 2/4 $294 premium (7% of equity) | SPY261222P00727000 x2 @ ask 1.47 (bid 1.46) SPY 726.62 | stop 727.71 (delta -0.61) | bands %B 0.28 | vs Dow -0.07%
+QQQ: no setup as of 11:16 | trend down | vwap 666.80 | last low 666.81@1035 high 668.46@1050 | close 665.72
+equity $4,422.39 | cash $3,956.99 | open 2 | closed 102
