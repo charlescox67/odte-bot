@@ -633,3 +633,10 @@ data: Yahoo, option quotes ~20m stale
 SPY: no setup as of 13:20 | trend down | vwap 726.59 | last low 725.69@1255 high 727.28@1150 | close 726.36
 QQQ: no setup as of 13:20 | trend down | vwap 665.78 | last low 664.76@1255 high 665.85@1300 | close 665.62
 equity $4,189.07 | cash $4,189.07 | open 0 | closed 105
+data: Yahoo, option quotes ~20m stale
+--- tick 2026-12-22 13:45:00 EST (signals as of 13:25) ---
+SPY: C setup L1255 stop 725.69 (SPY) — stop pulled in to 726.09 (pivot 725.69 would cost ~74%)
+  OPEN  DECENT 2/4 $304 premium (7% of equity) | SPY261222C00727000 x4 @ ask 0.76 (bid 0.75) SPY 726.71 | stop 726.09 (delta +0.55) | bands %B 0.83 | vs Dow +0.03%
+QQQ: C setup L1255 stop 664.76 (QQQ) — stop pulled in to 665.24 (pivot 664.76 would cost ~68%)
+  OPEN  DECENT 2/4 $272 premium (6% of equity) | QQQ261222C00666000 x2 @ ask 1.36 (bid 1.35) QQQ 666.19 | stop 665.24 (delta +0.64) | bands %B 0.82 | vs Dow +0.09%
+equity $4,184.99 | cash $3,608.99 | open 2 | closed 105
