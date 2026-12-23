@@ -1,0 +1,31 @@
+data: Yahoo, option quotes ~20m stale
+--- tick 2026-12-23 11:53:17 EST (signals as of 11:33) ---
+SPY: no setup as of 11:33 | trend none | vwap 729.74 | last low 728.72@1100 high 729.54@1105 | close 729.62
+QQQ: no setup as of 11:33 | trend up | vwap 671.54 | last low 670.85@1100 high 672.28@1040 | close 671.95
+equity $4,382.44 | cash $4,382.44 | open 0 | closed 107
+data: Yahoo, option quotes ~20m stale
+--- tick 2026-12-23 11:54:00 EST (signals as of 11:34) ---
+SPY: no setup as of 11:34 | trend none | vwap 729.74 | last low 728.72@1100 high 729.54@1105 | close 729.62
+QQQ: no setup as of 11:34 | trend up | vwap 671.54 | last low 670.85@1100 high 672.28@1040 | close 671.95
+equity $4,382.44 | cash $4,382.44 | open 0 | closed 107
+data: Yahoo, option quotes ~20m stale
+--- tick 2026-12-23 11:55:00 EST (signals as of 11:35) ---
+SPY: C setup L1100 stop 728.72 (SPY) — stop pulled in to 729.10 (pivot 728.72 would cost ~69%)
+SPY: C setup L1100 stop 728.72 (SPY) — skipped: conviction 1/4 is below the 2/4 minimum
+QQQ: C setup L1100 stop 670.85 (QQQ) — stop pulled in to 671.38 (pivot 670.85 would cost ~68%)
+QQQ: C setup L1100 stop 670.85 (QQQ) — already failing on live prices (77% of the room to the stop used since the signal)
+equity $4,382.44 | cash $4,382.44 | open 0 | closed 107
+data: Yahoo, option quotes ~20m stale
+--- tick 2026-12-23 11:56:00 EST (signals as of 11:36) ---
+SPY: C setup L1100 stop 728.72 (SPY) — stop pulled in to 729.03 (pivot 728.72 would cost ~65%)
+SPY: C setup L1100 stop 728.72 (SPY) — skipped: conviction 1/4 is below the 2/4 minimum
+QQQ: C setup L1100 stop 670.85 (QQQ) — stop pulled in to 671.27 (pivot 670.85 would cost ~63%)
+QQQ: C setup L1100 stop 670.85 (QQQ) — already failing on live prices (64% of the room to the stop used since the signal)
+equity $4,382.44 | cash $4,382.44 | open 0 | closed 107
+data: Yahoo, option quotes ~20m stale
+--- tick 2026-12-23 11:57:00 EST (signals as of 11:37) ---
+SPY: C setup L1100 stop 728.72 (SPY) — stop pulled in to 728.94 (pivot 728.72 would cost ~59%)
+SPY: C setup L1100 stop 728.72 (SPY) — skipped: conviction 1/4 is below the 2/4 minimum
+QQQ: C setup L1100 stop 670.85 (QQQ) — stop pulled in to 671.26 (pivot 670.85 would cost ~63%)
+QQQ: C setup L1100 stop 670.85 (QQQ) — skipped: conviction 1/4 is below the 2/4 minimum
+equity $4,382.44 | cash $4,382.44 | open 0 | closed 107
