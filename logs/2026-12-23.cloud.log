@@ -1192,3 +1192,8 @@ SPY: no setup as of 15:30 | trend up | vwap 732.29 | last low 732.51@1445 high 7
   CLOSE QQQ261223C00672000 x2 @ 3.69 (eod) pnl $+503.28 after $2.72 fees (+218% on the option)
 QQQ: no setup as of 15:30 | trend up | vwap 672.24 | last low 674.49@1445 high 675.20@1440 | close 675.53
 equity $5,284.12 | cash $5,284.12 | open 0 | closed 110
+data: Yahoo, option quotes ~20m stale
+--- tick 2026-12-23 15:52:00 EST (signals as of 15:32) ---
+SPY: no setup as of 15:32 | trend up | vwap 732.30 | last low 732.51@1445 high 733.01@1440 | close 733.10
+QQQ: no setup as of 15:32 | trend up | vwap 672.24 | last low 674.49@1445 high 675.20@1440 | close 675.53
+equity $5,284.12 | cash $5,284.12 | open 0 | closed 110
