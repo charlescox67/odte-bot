@@ -315,3 +315,9 @@ data: Yahoo, option quotes ~20m stale
 SPY: no setup as of 12:33 | trend up | vwap 729.79 | last low 729.30@1150 high 730.08@1145 | close 730.66
 QQQ: no setup as of 12:33 | trend up | vwap 671.56 | last low 671.84@1215 high 672.65@1135 | close 672.74
 equity $4,594.36 | cash $3,826.36 | open 2 | closed 107
+data: Yahoo, option quotes ~20m stale
+--- tick 2026-12-23 12:54:00 EST (signals as of 12:34) ---
+  CLOSE SPY261223C00730000 x4 @ 1.32 (target) pnl $+202.56 after $5.44 fees (+65% on the option)
+SPY: no setup as of 12:34 | trend up | vwap 729.79 | last low 729.30@1150 high 730.08@1145 | close 730.66
+QQQ: no setup as of 12:34 | trend up | vwap 671.56 | last low 671.84@1215 high 672.65@1135 | close 672.74
+equity $4,657.64 | cash $4,351.64 | open 1 | closed 108
