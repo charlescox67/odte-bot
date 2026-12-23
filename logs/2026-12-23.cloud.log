@@ -174,3 +174,8 @@ SPY: C setup L1150 stop 729.30 (SPY) — already holding
 QQQ: C setup L1150 stop 671.35 (QQQ) — stop pulled in to 671.43 (pivot 671.35 would cost ~49%)
   OPEN  GREAT 3/4 $232 premium (5% of equity) | QQQ261223C00672000 x2 @ ask 1.16 (bid 1.15) QQQ 672.36 | stop 671.43 (delta +0.56) | bands %B 0.85 SQUEEZE | vs Dow -0.08%
 equity $4,406.36 | cash $3,826.36 | open 2 | closed 107
+data: Yahoo, option quotes ~20m stale
+--- tick 2026-12-23 12:26:00 EST (signals as of 12:06) ---
+SPY: C setup L1150 stop 729.30 (SPY) — already holding
+QQQ: no setup as of 12:06 | trend up | vwap 671.55 | last low 671.35@1150 high 672.65@1135 | close 672.36
+equity $4,384.36 | cash $3,826.36 | open 2 | closed 107
