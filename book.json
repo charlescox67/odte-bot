@@ -1,5 +1,5 @@
 {
-  "cash": 5284.1189546563455,
+  "cash": 4887.358954656345,
   "positions": [
     {
       "id": "c4bc1a41",
@@ -3520,6 +3520,38 @@
       "bb_pct": 0.884,
       "bb_squeeze": false,
       "vs_dow_30m": 0.026
+    },
+    {
+      "id": "a185b341",
+      "symbol": "QQQ",
+      "contract": "QQQ261224P00682000",
+      "right": "P",
+      "strike": 682.0,
+      "expiry": "2026-12-24",
+      "qty": 7,
+      "entry_price": 0.56,
+      "entry_time": "2026-12-24T17:35:01.370731+00:00",
+      "entry_reason": "swing H1200",
+      "underlying_at_entry": 681.8499755859375,
+      "status": "open",
+      "mark": 0.56,
+      "exit_price": null,
+      "exit_time": null,
+      "exit_reason": null,
+      "signal_symbol": "QQQ",
+      "setup": "H1200",
+      "stop_at_entry": 682.3166422526042,
+      "stop_underlying": 682.3166422526042,
+      "spread_at_entry": 0.01,
+      "event_day": "",
+      "exit_basis": "",
+      "runner": false,
+      "fees": 4.76,
+      "peak_pct": 0.0,
+      "conviction": "decent 2/4",
+      "bb_pct": 0.063,
+      "bb_squeeze": false,
+      "vs_dow_30m": -0.084
     }
   ]
 }
