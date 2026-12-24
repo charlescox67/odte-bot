@@ -274,3 +274,9 @@ SPY: C setup L1210 stop 739.48 (SPY) — already failing on live prices (386% of
   RUNNER QQQ261224P00682000 at +84%: breaking out hard, holding for a deep red candle (keeps 40% of its best, min +30%)
 QQQ: no setup as of 12:27 | trend down | vwap 682.58 | last low 681.50@1210 high 682.79@1200 | close 681.96
 equity $5,608.36 | cash $4,887.36 | open 1 | closed 110
+data: Yahoo, option quotes ~20m stale
+--- tick 2026-12-24 12:48:00 EST (signals as of 12:28) ---
+SPY: C setup L1210 stop 739.48 (SPY) — stop pulled in to 740.10 (pivot 739.48 would cost ~141%)
+SPY: C setup L1210 stop 739.48 (SPY) — already failing on live prices (406% of the room to the stop used since the signal)
+QQQ: no setup as of 12:28 | trend down | vwap 682.58 | last low 681.50@1210 high 682.79@1200 | close 681.96
+equity $5,440.36 | cash $4,887.36 | open 1 | closed 110
