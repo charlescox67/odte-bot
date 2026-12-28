@@ -1,5 +1,5 @@
 {
-  "cash": 5596.598954656345,
+  "cash": 5184.518954656345,
   "positions": [
     {
       "id": "c4bc1a41",
@@ -3552,6 +3552,38 @@
       "bb_pct": 0.063,
       "bb_squeeze": false,
       "vs_dow_30m": -0.084
+    },
+    {
+      "id": "c882f48d",
+      "symbol": "SPY",
+      "contract": "SPY261228C00738000",
+      "right": "C",
+      "strike": 738.0,
+      "expiry": "2026-12-28",
+      "qty": 6,
+      "entry_price": 0.68,
+      "entry_time": "2026-12-28T18:50:02.630694+00:00",
+      "entry_reason": "swing L1305",
+      "underlying_at_entry": 737.9000244140625,
+      "status": "open",
+      "mark": 0.68,
+      "exit_price": null,
+      "exit_time": null,
+      "exit_reason": null,
+      "signal_symbol": "SPY",
+      "setup": "L1305",
+      "stop_at_entry": 737.3769474909856,
+      "stop_underlying": 737.3769474909856,
+      "spread_at_entry": 0.01,
+      "event_day": "",
+      "exit_basis": "",
+      "runner": false,
+      "fees": 4.08,
+      "peak_pct": 0.0,
+      "conviction": "great 3/4",
+      "bb_pct": 1.172,
+      "bb_squeeze": true,
+      "vs_dow_30m": 0.082
     }
   ]
 }
