@@ -865,3 +865,9 @@ SPY: P setup H1255 stop 736.20 (SPY) — stop pulled in to 735.90 (pivot 736.20 
 QQQ: P setup H1250 stop 676.62 (QQQ) — stop pulled in to 675.90 (pivot 676.62 would cost ~87%)
 QQQ: P setup H1250 stop 676.62 (QQQ) — skipped: conviction 1/4 is below the 2/4 minimum
 equity $5,498.43 | cash $5,122.43 | open 1 | closed 116
+data: Yahoo, option quotes ~20m stale
+--- tick 2026-12-29 13:51:00 EST (signals as of 13:31) ---
+SPY: no setup as of 13:31 | trend down | vwap 736.67 | last low 735.50@1300 high 736.20@1255 | close 735.43
+QQQ: P setup H1250 stop 676.62 (QQQ) — stop pulled in to 675.67 (pivot 676.62 would cost ~92%)
+  OPEN  DECENT 2/4 $393 premium (7% of equity) | QQQ261229P00675000 x3 @ ask 1.31 (bid 1.30) QQQ 674.76 | stop 675.67 (delta -0.65) | bands %B 0.04 | vs Dow -0.16%
+equity $5,603.59 | cash $4,727.39 | open 2 | closed 116
