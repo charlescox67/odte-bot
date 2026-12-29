@@ -350,3 +350,9 @@ data: Yahoo, option quotes ~20m stale
 SPY: no setup as of 11:39 | trend down | vwap 737.52 | last low 736.22@1105 high 737.59@1035 | close 736.27
 QQQ: no setup as of 11:39 | trend down | vwap 678.14 | last low 676.96@1110 high 679.20@1035 | close 676.97
 equity $5,119.31 | cash $4,915.31 | open 1 | closed 113
+data: Yahoo, option quotes ~20m stale
+--- tick 2026-12-29 12:00:00 EST (signals as of 11:40) ---
+  TRAIL SPY261229P00736000 stop 737.08 -> 736.79
+SPY: no setup as of 11:40 | trend down | vwap 737.52 | last low 736.22@1105 high 736.79@1125 | close 736.44
+QQQ: no setup as of 11:40 | trend down | vwap 678.14 | last low 676.96@1110 high 679.20@1035 | close 677.38
+equity $5,131.31 | cash $4,915.31 | open 1 | closed 113
