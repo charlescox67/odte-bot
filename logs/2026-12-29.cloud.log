@@ -94,3 +94,8 @@ SPY: no setup as of 10:19 | trend down | vwap 737.83 | last low 737.57@0950 high
   CLOSE QQQ261229P00679000 x1 @ 1.28 (swing_stop) pnl $-87.05 after $2.06 fees (-40% on the option)
 QQQ: no setup as of 10:19 | trend down | vwap 677.86 | last low 677.33@0950 high 678.72@0955 | close 677.44
 equity $5,291.39 | cash $5,291.39 | open 0 | closed 113
+data: Yahoo, option quotes ~20m stale
+--- tick 2026-12-29 10:44:00 EST (signals as of 10:24) ---
+SPY: no setup as of 10:24 | trend down | vwap 737.80 | last low 737.57@0950 high 738.63@0955 | close 737.07
+QQQ: no setup as of 10:24 | trend none | vwap 677.86 | last low 677.33@0950 high 678.72@0955 | close 678.21
+equity $5,291.39 | cash $5,291.39 | open 0 | closed 113
