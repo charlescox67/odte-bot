@@ -135,3 +135,8 @@ SPY: P setup H1035 stop 737.59 (SPY) — stop pulled in to 737.08 (pivot 737.59 
   OPEN  DECENT 2/4 $372 premium (7% of equity) | SPY261229P00736000 x6 @ ask 0.62 (bid 0.61) SPY 736.37 | stop 737.08 (delta -0.40) | bands %B -0.03 | vs Dow -0.06%
 QQQ: no setup as of 10:55 | trend none | vwap 678.20 | last low 677.20@1010 high 679.20@1035 | close 677.59
 equity $5,287.31 | cash $4,915.31 | open 1 | closed 113
+data: Yahoo, option quotes ~20m stale
+--- tick 2026-12-29 11:16:00 EST (signals as of 10:56) ---
+SPY: no setup as of 10:56 | trend down | vwap 737.69 | last low 736.66@1020 high 737.59@1035 | close 736.37
+QQQ: no setup as of 10:56 | trend none | vwap 678.20 | last low 677.20@1010 high 679.20@1035 | close 677.59
+equity $5,235.28 | cash $4,915.31 | open 1 | closed 113
