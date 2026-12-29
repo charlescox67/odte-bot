@@ -88,3 +88,9 @@ data: Yahoo, option quotes ~20m stale
 SPY: no setup as of 10:18 | trend down | vwap 738.09 | last low 737.57@0950 high 738.63@0955 | close 736.94
   OPEN  DECENT 2/4 $213 premium (4% of equity) | QQQ261229P00679000 x1 @ ask 2.13 (bid 2.12) QQQ 678.55 | stop 678.72 (delta -0.65) | bands %B 0.08 | vs Dow +0.24%
 equity $5,377.41 | cash $5,164.41 | open 1 | closed 112
+data: Yahoo, option quotes ~20m stale
+--- tick 2026-12-29 10:39:00 EST (signals as of 10:19) ---
+SPY: no setup as of 10:19 | trend down | vwap 737.83 | last low 737.57@0950 high 738.63@0955 | close 736.94
+  CLOSE QQQ261229P00679000 x1 @ 1.28 (swing_stop) pnl $-87.05 after $2.06 fees (-40% on the option)
+QQQ: no setup as of 10:19 | trend down | vwap 677.86 | last low 677.33@0950 high 678.72@0955 | close 677.44
+equity $5,291.39 | cash $5,291.39 | open 0 | closed 113
