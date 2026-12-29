@@ -109,3 +109,8 @@ data: Yahoo, option quotes ~20m stale
 SPY: no setup as of 10:34 | trend down | vwap 737.77 | last low 737.57@0950 high 738.63@0955 | close 737.36
 QQQ: no setup as of 10:34 | trend none | vwap 677.90 | last low 677.20@1010 high 678.79@1015 | close 678.49
 equity $5,291.39 | cash $5,291.39 | open 0 | closed 113
+data: Yahoo, option quotes ~20m stale
+--- tick 2026-12-29 10:59:00 EST (signals as of 10:39) ---
+SPY: no setup as of 10:39 | trend down | vwap 737.76 | last low 736.66@1020 high 738.63@0955 | close 737.22
+QQQ: no setup as of 10:39 | trend none | vwap 677.91 | last low 677.20@1010 high 678.79@1015 | close 678.30
+equity $5,291.39 | cash $5,291.39 | open 0 | closed 113
