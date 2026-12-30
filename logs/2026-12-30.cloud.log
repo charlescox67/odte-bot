@@ -750,3 +750,8 @@ SPY: P setup H1405 stop 729.37 (SPY) — outside entry window 10:00-14:00
   CLOSE QQQ261230P00669000 x3 @ 2.37 (runner_dip) pnl $+300.55 after $4.08 fees (+75% on the option)
 QQQ: P setup H1400 stop 668.57 (QQQ) — outside entry window 10:00-14:00
 equity $7,514.22 | cash $7,514.22 | open 0 | closed 121
+data: Yahoo, option quotes ~20m stale
+--- tick 2026-12-30 14:47:00 EST (signals as of 14:27) ---
+SPY: P setup H1405 stop 729.37 (SPY) — outside entry window 10:00-14:00
+QQQ: P setup H1400 stop 668.57 (QQQ) — outside entry window 10:00-14:00
+equity $7,514.22 | cash $7,514.22 | open 0 | closed 121
