@@ -396,3 +396,9 @@ SPY: P setup H1300 stop 730.64 (SPY) — already holding
 QQQ: P setup H1300 stop 669.84 (QQQ) — stop pulled in to 669.12 (pivot 669.84 would cost ~77%)
 QQQ: P setup H1300 stop 669.84 (QQQ) — already failing on live prices (93% of the room to the stop used since the signal)
 equity $6,361.00 | cash $5,359.01 | open 1 | closed 119
+data: Yahoo, option quotes ~20m stale
+--- tick 2026-12-30 13:36:00 EST (signals as of 13:16) ---
+SPY: P setup H1300 stop 730.64 (SPY) — already holding
+QQQ: P setup H1300 stop 669.84 (QQQ) — stop pulled in to 669.06 (pivot 669.84 would cost ~82%)
+QQQ: P setup H1300 stop 669.84 (QQQ) — already failing on live prices (121% of the room to the stop used since the signal)
+equity $6,235.25 | cash $5,359.01 | open 1 | closed 119
