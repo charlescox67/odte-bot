@@ -44,3 +44,9 @@ data: Yahoo, option quotes ~20m stale
 QQQ: P setup H1150 stop 671.93 (QQQ) — stop pulled in to 671.79 (pivot 671.93 would cost ~51%)
 QQQ: P setup H1150 stop 671.93 (QQQ) — already failing on live prices (69% of the room to the stop used since the signal)
 equity $5,254.45 | cash $4,888.45 | open 1 | closed 118
+data: Yahoo, option quotes ~20m stale
+--- tick 2026-12-30 12:27:00 EST (signals as of 12:07) ---
+SPY: no setup as of 12:07 | trend down | vwap 734.23 | last low 731.23@1145 high 732.05@1150 | close 731.56
+QQQ: P setup H1150 stop 671.93 (QQQ) — stop pulled in to 671.79 (pivot 671.93 would cost ~51%)
+QQQ: P setup H1150 stop 671.93 (QQQ) — already failing on live prices (76% of the room to the stop used since the signal)
+equity $5,234.29 | cash $4,888.45 | open 1 | closed 118
