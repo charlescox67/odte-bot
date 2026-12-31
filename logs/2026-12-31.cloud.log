@@ -150,3 +150,9 @@ SPY: P setup H1220 stop 721.16 (SPY) — stop pulled in to 720.53 (pivot 721.16 
 SPY: P setup H1220 stop 721.16 (SPY) — already failing on live prices (62% of the room to the stop used since the signal)
 QQQ: no setup as of 12:47 | trend down | vwap 660.62 | last low 658.47@1215 high 659.83@1220 | close 657.20
 equity $7,514.57 | cash $7,183.73 | open 1 | closed 122
+data: Yahoo, option quotes ~20m stale
+--- tick 2026-12-31 13:08:00 EST (signals as of 12:48) ---
+SPY: P setup H1220 stop 721.16 (SPY) — stop pulled in to 720.89 (pivot 721.16 would cost ~54%)
+SPY: P setup H1220 stop 721.16 (SPY) — skipped: conviction 0/4 is below the 2/4 minimum
+QQQ: no setup as of 12:48 | trend down | vwap 660.61 | last low 658.47@1215 high 659.83@1220 | close 657.20
+equity $7,535.63 | cash $7,183.73 | open 1 | closed 122
