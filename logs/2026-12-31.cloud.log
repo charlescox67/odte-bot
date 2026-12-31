@@ -273,3 +273,10 @@ data: Yahoo, option quotes ~20m stale
 SPY: no setup as of 13:11 | trend down | vwap 723.37 | last low 718.71@1250 high 720.78@1255 | close 719.83
 QQQ: P setup H1255 stop 659.29 (QQQ) — already holding
 equity $7,272.26 | cash $6,633.01 | open 2 | closed 122
+data: Yahoo, option quotes ~20m stale
+--- tick 2026-12-31 13:32:00 EST (signals as of 13:12) ---
+  CLOSE SPY261231P00720000 x4 @ 0.81 (swing_stop) pnl $-230.95 after $5.44 fees (-41% on the option)
+SPY: no setup as of 13:12 | trend down | vwap 723.36 | last low 718.71@1250 high 720.78@1255 | close 719.83
+  CLOSE QQQ261231P00658000 x3 @ 0.73 (backstop) pnl $-239.25 after $4.08 fees (-52% on the option)
+QQQ: P setup H1255 stop 659.29 (QQQ) — already failing on live prices (127% of the room to the stop used since the signal)
+equity $7,168.58 | cash $7,168.58 | open 0 | closed 124
