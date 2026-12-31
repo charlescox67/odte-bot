@@ -1,5 +1,5 @@
 {
-  "cash": 7514.217116277446,
+  "cash": 6994.137116277446,
   "positions": [
     {
       "id": "c4bc1a41",
@@ -3872,6 +3872,38 @@
       "bb_pct": 0.232,
       "bb_squeeze": false,
       "vs_dow_30m": 0.037
+    },
+    {
+      "id": "8d81d1bd",
+      "symbol": "SPY",
+      "contract": "SPY261231P00720000",
+      "right": "P",
+      "strike": 720.0,
+      "expiry": "2026-12-31",
+      "qty": 6,
+      "entry_price": 0.86,
+      "entry_time": "2026-12-31T17:40:08.424877+00:00",
+      "entry_reason": "swing H1200",
+      "underlying_at_entry": 720.1799926757812,
+      "status": "open",
+      "mark": 0.86,
+      "exit_price": null,
+      "exit_time": null,
+      "exit_reason": null,
+      "signal_symbol": "SPY",
+      "setup": "H1200",
+      "stop_at_entry": 721.2259386217272,
+      "stop_underlying": 721.2259386217272,
+      "spread_at_entry": 0.01,
+      "event_day": "",
+      "exit_basis": "",
+      "runner": false,
+      "fees": 4.08,
+      "peak_pct": 0.0,
+      "conviction": "decent 2/4",
+      "bb_pct": 0.094,
+      "bb_squeeze": false,
+      "vs_dow_30m": 0.007
     }
   ]
 }
