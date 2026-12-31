@@ -3886,7 +3886,7 @@
       "entry_reason": "swing H1200",
       "underlying_at_entry": 720.1799926757812,
       "status": "open",
-      "mark": 1.03,
+      "mark": 1.0,
       "exit_price": null,
       "exit_time": null,
       "exit_reason": null,
