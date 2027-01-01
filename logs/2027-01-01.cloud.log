@@ -130,3 +130,9 @@ data: Yahoo, option quotes ~20m stale
 SPY: no setup as of 14:02 | trend up | vwap 721.63 | last low 720.66@1440 high 723.68@1520 | close 723.09
 QQQ: no setup as of 14:02 | trend up | vwap 659.81 | last low 659.40@1440 high 663.22@1515 | close 662.47
 equity $7,168.58 | cash $7,168.58 | open 0 | closed 124
+data: Yahoo, option quotes ~20m stale
+--- tick 2027-01-01 14:27:00 EST (signals as of 14:07) ---
+!!! event_calendar.py ends 2026-12-31 — add new dates
+SPY: no setup as of 14:07 | trend up | vwap 721.63 | last low 720.66@1440 high 723.68@1520 | close 723.09
+QQQ: no setup as of 14:07 | trend up | vwap 659.81 | last low 659.40@1440 high 663.22@1515 | close 662.47
+equity $7,168.58 | cash $7,168.58 | open 0 | closed 124
